@@ -2,7 +2,6 @@
 
 Aplikasi **Data Barang** berbasis PHP OOP dan MySQL dengan struktur modular (front controller, routing whitelist, template bersama) yang dilengkapi **registrasi, login, logout, session, pembatasan akses berdasarkan role**, serta **REST API JSON** yang dikonsumsi lewat **Fetch (AJAX)**.
 
-| | |
 |---|---|
 | **Nama** | Alfy Ramadhan |
 | **NIM** | 312510298 |
