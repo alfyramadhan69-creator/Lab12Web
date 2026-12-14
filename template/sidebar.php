@@ -5,6 +5,7 @@
     <a href="<?= BASE_URL ?>barang/index">Data Barang</a>
     <a href="<?= BASE_URL ?>barang/tambah">Tambah Barang</a>
     <a href="<?= BASE_URL ?>artikel/index">Daftar Artikel</a>
+        <a href="<?= BASE_URL ?>artikel/api-demo">Artikel (API)</a>
     <a href="<?= BASE_URL ?>artikel/tambah">Tambah Artikel</a>
     <?php if ((Auth::user()["role"] ?? "") === "admin"): ?>
         <a href="<?= BASE_URL ?>admin/kelola">Kelola Pengguna</a>
@@ -16,6 +17,7 @@
 <?php else: ?>
     <a href="<?= BASE_URL ?>barang/index">Data Barang</a>
     <a href="<?= BASE_URL ?>artikel/index">Daftar Artikel</a>
+     <a href="<?= BASE_URL ?>artikel/api-demo">Artikel (API)</a>
     <a href="<?= BASE_URL ?>auth/login">Login</a>
     <a href="<?= BASE_URL ?>auth/register">Registrasi</a>
 <?php endif; ?>

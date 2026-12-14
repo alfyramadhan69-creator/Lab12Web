@@ -48,4 +48,4 @@ $jumlahKolom = $login ? 7 : 6;
     <?php else: ?>
         <tr><td colspan="<?= $jumlahKolom ?>">Belum ada data</td></tr>
     <?php endif; ?>
-</table>
+</table>profil.php
